@@ -1,0 +1,56 @@
+.main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.tableForm {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-rows: 1fr;
+  gap: 8px;
+  width: auto;
+  align-items: start;
+  border: 1px solid black;
+  padding: 3px;
+  border-radius: 4px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-items: center;
+}
+
+.employee-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 240px;
+  padding: 16px;
+}
+
+.employee-form button {
+  padding: 8px;
+  align-self: center;
+}
+
+.employee-form input {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 8px;
+}
+
+.form-error {
+  color: #b00020;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .tableForm {
+    grid-template-columns: 1fr;
+  }
+}
